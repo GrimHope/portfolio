@@ -1,6 +1,17 @@
 # All projects
 
 <!-- generated:start -->
+## Theses
+
+### Master's thesis
+
+<div class="project-card" markdown>
+<h3><a href="EdgeVision/edgevision/">EdgeVision: compact vision models for embedded devices</a></h3>
+<p class="project-meta">Master's thesis · 2026-12</p>
+<p>Follow-up study of my M31 internship thesis, on public data. A small CNN that spots hands in a lab hazard zone, then made to learn new conditions without forgetting, distilled, quantized to INT8 and served over FastAPI. Every technique measured on public data over several seeds.</p>
+<span class="tag">Python</span> <span class="tag">PyTorch</span> <span class="tag">ROCm</span> <span class="tag">ONNX Runtime</span> <span class="tag">TFLite</span> <span class="tag">FastAPI</span> <span class="tag">Docker</span> <span class="tag">pytest</span> <span class="tag">edge AI</span> <span class="tag">continual learning</span> <span class="tag">knowledge distillation</span> <span class="tag">quantization</span> <span class="tag">model export</span>
+</div>
+
 ## Personal projects
 
 ### Personal projects

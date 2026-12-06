@@ -1,4 +1,13 @@
 {
+  "EdgeVision/edgevision": {
+    "repo": "EdgeVision",
+    "folder": "",
+    "commit": "local",
+    "level": "page",
+    "demo": "",
+    "featured": true,
+    "hash": "6c0d8dc75a9eb286de0472b500387a17a6efaa48f6bc0326176281c66cee984e"
+  },
   "Kosmos2/kosmos2": {
     "repo": "Kosmos2",
     "folder": "",

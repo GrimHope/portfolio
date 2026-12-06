@@ -13,6 +13,13 @@ Il codice della maggior parte dei progetti è privato; ogni pagina spiega cosa f
 
 <!-- featured:start -->
 <div class="project-card" markdown>
+<h3><a href="projects/EdgeVision/edgevision/">EdgeVision: compact vision models for embedded devices</a></h3>
+<p class="project-meta">Master's thesis · 2026-12</p>
+<p>Follow-up study of my M31 internship thesis, on public data. A small CNN that spots hands in a lab hazard zone, then made to learn new conditions without forgetting, distilled, quantized to INT8 and served over FastAPI. Every technique measured on public data over several seeds.</p>
+<span class="tag">Python</span> <span class="tag">PyTorch</span> <span class="tag">ROCm</span> <span class="tag">ONNX Runtime</span> <span class="tag">TFLite</span> <span class="tag">FastAPI</span> <span class="tag">Docker</span> <span class="tag">pytest</span> <span class="tag">edge AI</span> <span class="tag">continual learning</span> <span class="tag">knowledge distillation</span> <span class="tag">quantization</span> <span class="tag">model export</span>
+</div>
+
+<div class="project-card" markdown>
 <h3><a href="projects/MasterChefsRAG/masterchefsrag/">Master Chef's RAG</a></h3>
 <p class="project-meta">Personal projects · 2026-11</p>
 <p>A recipe assistant over 50,000 recipes that understands constraints like time, diet and ingredients, cites its sources and declines what it cannot answer.</p>
