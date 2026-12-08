@@ -13,6 +13,13 @@ Il codice della maggior parte dei progetti è privato; ogni pagina spiega cosa f
 
 <!-- featured:start -->
 <div class="project-card" markdown>
+<h3><a href="projects/Kosmos2/kosmos2/">Kosmos 2.0: safe live editing of shared databases</a></h3>
+<p class="project-meta">Bachelor's thesis · 2026-11</p>
+<p>Several people browse and edit shared MariaDB, PostgreSQL or MongoDB databases from the browser at once. Changes appear live, and concurrent saves become a field-by-field merge instead of overwriting each other.</p>
+<span class="tag">Python</span> <span class="tag">FastAPI</span> <span class="tag">SQLAlchemy</span> <span class="tag">PostgreSQL</span> <span class="tag">MariaDB</span> <span class="tag">MongoDB</span> <span class="tag">Docker</span> <span class="tag">Qwen2.5</span> <span class="tag">concurrency</span> <span class="tag">optimistic locking</span> <span class="tag">Server-Sent Events</span> <span class="tag">text-to-SQL</span>
+</div>
+
+<div class="project-card" markdown>
 <h3><a href="projects/EdgeVision/edgevision/">EdgeVision: compact vision models for embedded devices</a></h3>
 <p class="project-meta">Master's thesis · 2026-12</p>
 <p>Follow-up study of my M31 internship thesis, on public data. A small CNN that spots hands in a lab hazard zone, then made to learn new conditions without forgetting, distilled, quantized to INT8 and served over FastAPI. Every technique measured on public data over several seeds.</p>
@@ -24,13 +31,6 @@ Il codice della maggior parte dei progetti è privato; ogni pagina spiega cosa f
 <p class="project-meta">Personal projects · 2026-11</p>
 <p>A recipe assistant over 50,000 recipes that understands constraints like time, diet and ingredients, cites its sources and declines what it cannot answer.</p>
 <span class="tag">Python</span> <span class="tag">FastAPI</span> <span class="tag">React</span> <span class="tag">BM25</span> <span class="tag">bge-small</span> <span class="tag">Qwen2.5</span> <span class="tag">RAG</span> <span class="tag">LLM</span> <span class="tag">information retrieval</span> <span class="tag">evaluation</span>
-</div>
-
-<div class="project-card" markdown>
-<h3><a href="projects/Kosmos2/kosmos2/">Kosmos 2.0: safe live editing of shared databases</a></h3>
-<p class="project-meta">Personal projects · 2026-11</p>
-<p>Several people browse and edit shared MariaDB, PostgreSQL or MongoDB databases from the browser at once. Changes appear live, and concurrent saves become a field-by-field merge instead of overwriting each other.</p>
-<span class="tag">Python</span> <span class="tag">FastAPI</span> <span class="tag">SQLAlchemy</span> <span class="tag">PostgreSQL</span> <span class="tag">MariaDB</span> <span class="tag">MongoDB</span> <span class="tag">Docker</span> <span class="tag">Qwen2.5</span> <span class="tag">concurrency</span> <span class="tag">optimistic locking</span> <span class="tag">Server-Sent Events</span> <span class="tag">text-to-SQL</span>
 </div>
 
 <div class="project-card" markdown>

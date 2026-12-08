@@ -1,6 +1,6 @@
 # Kosmos 2.0: safe live editing of shared databases
 
-<p class="project-meta">Personal projects · 2026-11</p>
+<p class="project-meta">Bachelor's thesis · 2026-11</p>
 
 <span class="tag">Python</span> <span class="tag">FastAPI</span> <span class="tag">SQLAlchemy</span> <span class="tag">PostgreSQL</span> <span class="tag">MariaDB</span> <span class="tag">MongoDB</span> <span class="tag">Docker</span> <span class="tag">Qwen2.5</span> <span class="tag">concurrency</span> <span class="tag">optimistic locking</span> <span class="tag">Server-Sent Events</span> <span class="tag">text-to-SQL</span>
 
