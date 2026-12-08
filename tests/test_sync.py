@@ -134,7 +134,8 @@ def test_sections_and_new_projects_go_last():
     entries = [
         e("course1", "course", "OR2", "2026-01-01"),
         e("pers2", "personal", "Personal", "2026-03-01"),
-        e("thesis1", "thesis", "Master's", "2026-04-01"),
+        e("thesis1", "thesis", "Master's thesis", "2026-04-01"),
+        e("thesis0", "thesis", "Bachelor's thesis", "2025-01-01"),
         e("pers1", "personal", "Personal", "2026-02-01"),
     ]
-    assert [x.repo for x in ordered(entries)] == ["thesis1", "pers1", "pers2", "course1"]
+    assert [x.repo for x in ordered(entries)] == ["thesis1", "thesis0", "pers1", "pers2", "course1"]

@@ -3,15 +3,6 @@
 <!-- generated:start -->
 ## Tesi
 
-### Bachelor's thesis
-
-<div class="project-card" markdown>
-<h3><a href="Kosmos2/kosmos2/">Kosmos 2.0: safe live editing of shared databases</a></h3>
-<p class="project-meta">Bachelor's thesis · 2026-11</p>
-<p>Several people browse and edit shared MariaDB, PostgreSQL or MongoDB databases from the browser at once. Changes appear live, and concurrent saves become a field-by-field merge instead of overwriting each other.</p>
-<span class="tag">Python</span> <span class="tag">FastAPI</span> <span class="tag">SQLAlchemy</span> <span class="tag">PostgreSQL</span> <span class="tag">MariaDB</span> <span class="tag">MongoDB</span> <span class="tag">Docker</span> <span class="tag">Qwen2.5</span> <span class="tag">concurrency</span> <span class="tag">optimistic locking</span> <span class="tag">Server-Sent Events</span> <span class="tag">text-to-SQL</span>
-</div>
-
 ### Master's thesis
 
 <div class="project-card" markdown>
@@ -19,6 +10,15 @@
 <p class="project-meta">Master's thesis · 2026-12</p>
 <p>Follow-up study of my M31 internship thesis, on public data. A small CNN that spots hands in a lab hazard zone, then made to learn new conditions without forgetting, distilled, quantized to INT8 and served over FastAPI. Every technique measured on public data over several seeds.</p>
 <span class="tag">Python</span> <span class="tag">PyTorch</span> <span class="tag">ROCm</span> <span class="tag">ONNX Runtime</span> <span class="tag">TFLite</span> <span class="tag">FastAPI</span> <span class="tag">Docker</span> <span class="tag">pytest</span> <span class="tag">edge AI</span> <span class="tag">continual learning</span> <span class="tag">knowledge distillation</span> <span class="tag">quantization</span> <span class="tag">model export</span>
+</div>
+
+### Bachelor's thesis
+
+<div class="project-card" markdown>
+<h3><a href="Kosmos2/kosmos2/">Kosmos 2.0: safe live editing of shared databases</a></h3>
+<p class="project-meta">Bachelor's thesis · 2026-11</p>
+<p>Several people browse and edit shared MariaDB, PostgreSQL or MongoDB databases from the browser at once. Changes appear live, and concurrent saves become a field-by-field merge instead of overwriting each other.</p>
+<span class="tag">Python</span> <span class="tag">FastAPI</span> <span class="tag">SQLAlchemy</span> <span class="tag">PostgreSQL</span> <span class="tag">MariaDB</span> <span class="tag">MongoDB</span> <span class="tag">Docker</span> <span class="tag">Qwen2.5</span> <span class="tag">concurrency</span> <span class="tag">optimistic locking</span> <span class="tag">Server-Sent Events</span> <span class="tag">text-to-SQL</span>
 </div>
 
 ## Progetti personali

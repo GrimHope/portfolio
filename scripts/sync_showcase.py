@@ -57,6 +57,8 @@ LOCK_FILE = ROOT / "showcase.lock.json"
 LEVELS = ["hidden", "card", "page", "demo", "open"]
 # Order of the sections on the site: theses first, university courses last.
 CONTEXT_TYPES = ["thesis", "personal", "company", "course"]
+# Contexts with a fixed place at the top of their section; any other context follows in the order it first appeared.
+CONTEXT_FIRST = ["Master's thesis", "Bachelor's thesis"]
 CONTEXT_LABELS = {
     "en": {"course": "University courses", "thesis": "Theses", "company": "Work", "personal": "Personal projects"},
     "it": {"course": "Corsi universitari", "thesis": "Tesi", "company": "Lavoro", "personal": "Progetti personali"},
@@ -382,7 +384,8 @@ def ordered(entries: list[Entry]) -> list[Entry]:
 
     def key(e: Entry):
         ctx = (e.meta["context_type"], str(e.meta["context"]))
-        return (CONTEXT_TYPES.index(ctx[0]), first[ctx], ctx[1], e.added, e.meta["title"])
+        fixed = CONTEXT_FIRST.index(ctx[1]) if ctx[1] in CONTEXT_FIRST else len(CONTEXT_FIRST)
+        return (CONTEXT_TYPES.index(ctx[0]), fixed, first[ctx], ctx[1], e.added, e.meta["title"])
 
     return sorted(entries, key=key)
 
