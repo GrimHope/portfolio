@@ -1,6 +1,17 @@
 # Tutti i progetti
 
 <!-- generated:start -->
+## Corsi universitari
+
+### Operations Research 2 (M.Sc.)
+
+<div class="project-card" markdown>
+<h3>TSPSolver: heuristics and branch-and-cut for the travelling salesman problem</h3>
+<p class="project-meta">Operations Research 2 (M.Sc.) · 2022-08</p>
+<p>A C solver for the symmetric TSP with the main families of methods side by side: constructive heuristics, tabu search, VNS, simulated annealing, a genetic algorithm, CPLEX branch-and-cut and matheuristics. On ten TSPLIB instances, VNS ends 0.23% above the optimum on average after 10 seconds.</p>
+<span class="tag">C</span> <span class="tag">CPLEX</span> <span class="tag">CMake</span> <span class="tag">combinatorial optimisation</span> <span class="tag">travelling salesman problem</span> <span class="tag">metaheuristics</span> <span class="tag">mixed-integer programming</span>
+</div>
+
 ## Tesi
 
 ### Master's thesis

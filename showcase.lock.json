@@ -26,6 +26,15 @@
     "featured": true,
     "hash": "592a0c887aba1a6d8b6dae7483f744356da9ea55d2c4f60ae4872117a00f0402"
   },
+  "TSPSolver/tspsolver": {
+    "repo": "TSPSolver",
+    "folder": "",
+    "commit": "local",
+    "level": "card",
+    "demo": "",
+    "featured": false,
+    "hash": "497b1bde94ae462c5277c2ece21392182ceb53ce7fa1b49c222d0dd6a394850c"
+  },
   "chiron-agent/chiron-agent": {
     "repo": "chiron-agent",
     "folder": "",
