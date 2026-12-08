@@ -122,3 +122,19 @@ def test_site_builds_with_synced_project(site):
     assert b.returncode == 0, b.stderr
     assert (site_dir / "site/projects/msc-example-course/example-lab/index.html").exists()
     assert (site_dir / "site/it/projects/msc-example-course/example-lab/index.html").exists()
+
+
+def test_sections_and_new_projects_go_last():
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+    from sync_showcase import Entry, ordered
+
+    def e(repo, ctype, ctx, added):
+        return Entry(repo, "", {"slug": repo, "title": repo, "context": ctx, "context_type": ctype}, "x", added=added)
+
+    entries = [
+        e("course1", "course", "OR2", "2026-01-01"),
+        e("pers2", "personal", "Personal", "2026-03-01"),
+        e("thesis1", "thesis", "Master's", "2026-04-01"),
+        e("pers1", "personal", "Personal", "2026-02-01"),
+    ]
+    assert [x.repo for x in ordered(entries)] == ["thesis1", "pers1", "pers2", "course1"]

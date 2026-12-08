@@ -1,17 +1,6 @@
 # All projects
 
 <!-- generated:start -->
-## University courses
-
-### Operations Research 2 (M.Sc.)
-
-<div class="project-card" markdown>
-<h3>TSPSolver: heuristics and branch-and-cut for the travelling salesman problem</h3>
-<p class="project-meta">Operations Research 2 (M.Sc.) · 2022-08</p>
-<p>A C solver for the symmetric TSP with the main families of methods side by side: constructive heuristics, tabu search, VNS, simulated annealing, a genetic algorithm, CPLEX branch-and-cut and matheuristics. On ten TSPLIB instances, VNS ends 0.23% above the optimum on average after 10 seconds.</p>
-<span class="tag">C</span> <span class="tag">CPLEX</span> <span class="tag">CMake</span> <span class="tag">combinatorial optimisation</span> <span class="tag">travelling salesman problem</span> <span class="tag">metaheuristics</span> <span class="tag">mixed-integer programming</span>
-</div>
-
 ## Theses
 
 ### Bachelor's thesis
@@ -34,6 +23,15 @@
 
 ## Personal projects
 
+### Technical assignments
+
+<div class="project-card" markdown>
+<h3><a href="chiron-agent/chiron-agent/">Chiron: a data-analysis agent as a service</a></h3>
+<p class="project-meta">Technical assignments · 2026-10</p>
+<p>Ask a question about a CSV file; an LLM agent writes and runs Python in a sandbox and returns the answer, a chart and its full reasoning trace over an HTTP API.</p>
+<span class="tag">Python</span> <span class="tag">FastAPI</span> <span class="tag">SQLite</span> <span class="tag">Plotly</span> <span class="tag">Docker</span> <span class="tag">pytest</span> <span class="tag">LLM agents</span> <span class="tag">ReAct</span> <span class="tag">sandboxing</span> <span class="tag">hexagonal architecture</span>
+</div>
+
 ### Personal projects
 
 <div class="project-card" markdown>
@@ -43,13 +41,15 @@
 <span class="tag">Python</span> <span class="tag">FastAPI</span> <span class="tag">React</span> <span class="tag">BM25</span> <span class="tag">bge-small</span> <span class="tag">Qwen2.5</span> <span class="tag">RAG</span> <span class="tag">LLM</span> <span class="tag">information retrieval</span> <span class="tag">evaluation</span>
 </div>
 
-### Technical assignments
+## University courses
+
+### Operations Research 2 (M.Sc.)
 
 <div class="project-card" markdown>
-<h3><a href="chiron-agent/chiron-agent/">Chiron: a data-analysis agent as a service</a></h3>
-<p class="project-meta">Technical assignments · 2026-10</p>
-<p>Ask a question about a CSV file; an LLM agent writes and runs Python in a sandbox and returns the answer, a chart and its full reasoning trace over an HTTP API.</p>
-<span class="tag">Python</span> <span class="tag">FastAPI</span> <span class="tag">SQLite</span> <span class="tag">Plotly</span> <span class="tag">Docker</span> <span class="tag">pytest</span> <span class="tag">LLM agents</span> <span class="tag">ReAct</span> <span class="tag">sandboxing</span> <span class="tag">hexagonal architecture</span>
+<h3>TSPSolver: heuristics and branch-and-cut for the travelling salesman problem</h3>
+<p class="project-meta">Operations Research 2 (M.Sc.) · 2022-08</p>
+<p>A C solver for the symmetric TSP with the main families of methods side by side: constructive heuristics, tabu search, VNS, simulated annealing, a genetic algorithm, CPLEX branch-and-cut and matheuristics. On ten TSPLIB instances, VNS ends 0.23% above the optimum on average after 10 seconds.</p>
+<span class="tag">C</span> <span class="tag">CPLEX</span> <span class="tag">CMake</span> <span class="tag">combinatorial optimisation</span> <span class="tag">travelling salesman problem</span> <span class="tag">metaheuristics</span> <span class="tag">mixed-integer programming</span>
 </div>
 
 <!-- generated:end -->

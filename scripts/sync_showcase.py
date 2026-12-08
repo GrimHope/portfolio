@@ -36,6 +36,7 @@ from __future__ import annotations
 import argparse
 import base64
 import hashlib
+from datetime import datetime, timezone
 import json
 import os
 import re
@@ -54,7 +55,8 @@ PROJECTS_DIR = DOCS / "projects"
 LOCK_FILE = ROOT / "showcase.lock.json"
 
 LEVELS = ["hidden", "card", "page", "demo", "open"]
-CONTEXT_TYPES = ["course", "thesis", "company", "personal"]
+# Order of the sections on the site: theses first, university courses last.
+CONTEXT_TYPES = ["thesis", "personal", "company", "course"]
 CONTEXT_LABELS = {
     "en": {"course": "University courses", "thesis": "Theses", "company": "Work", "personal": "Personal projects"},
     "it": {"course": "Corsi universitari", "thesis": "Tesi", "company": "Lavoro", "personal": "Progetti personali"},
@@ -197,6 +199,7 @@ class Entry:
     meta: dict
     commit: str
     files: dict[str, bytes] = field(default_factory=dict)   # relative to .showcase/
+    added: str = ""               # when the project first appeared on the site (kept in the lock)
 
     @property
     def key(self) -> str:
@@ -369,8 +372,19 @@ def card(e: Entry, lang: str, link_prefix: str) -> str:
     )
 
 
-def sort_key(e: Entry):
-    return (str(e.meta["context"]), e.meta.get("order", 999), str(e.meta.get("date", "")), e.meta["title"])
+def ordered(entries: list[Entry]) -> list[Entry]:
+    """Section order (CONTEXT_TYPES), then each context in the order it first appeared on the site,
+    then projects in the order they were added: a new project always goes to the bottom of its section."""
+    first: dict[tuple[str, str], str] = {}
+    for e in entries:
+        k = (e.meta["context_type"], str(e.meta["context"]))
+        first[k] = min(first.get(k, e.added), e.added)
+
+    def key(e: Entry):
+        ctx = (e.meta["context_type"], str(e.meta["context"]))
+        return (CONTEXT_TYPES.index(ctx[0]), first[ctx], ctx[1], e.added, e.meta["title"])
+
+    return sorted(entries, key=key)
 
 
 def listing(entries: list[Entry], lang: str) -> str:
@@ -378,7 +392,7 @@ def listing(entries: list[Entry], lang: str) -> str:
         return "*No projects published yet.*" if lang == "en" else "*Nessun progetto pubblicato.*"
     out = []
     for ctype in CONTEXT_TYPES:
-        group = sorted((e for e in entries if e.meta["context_type"] == ctype), key=sort_key)
+        group = [e for e in ordered(entries) if e.meta["context_type"] == ctype]
         if not group:
             continue
         out.append(f"## {CONTEXT_LABELS[lang][ctype]}\n")
@@ -392,7 +406,7 @@ def listing(entries: list[Entry], lang: str) -> str:
 
 
 def featured(entries: list[Entry], lang: str) -> str:
-    feats = sorted((e for e in entries if e.meta.get("featured")), key=sort_key)
+    feats = [e for e in ordered(entries) if e.meta.get("featured")]
     if not feats:
         return ("*Featured projects will appear here once they are published.*" if lang == "en"
                 else "*I progetti in evidenza appariranno qui una volta pubblicati.*")
@@ -432,6 +446,7 @@ def lock_of(entries: list[Entry]) -> dict:
             "demo": e.meta.get("demo") or "",
             "featured": bool(e.meta.get("featured")),
             "hash": e.content_hash(),
+            "added": e.added,
         }
         for e in sorted(entries, key=lambda x: x.key)
     }
@@ -501,6 +516,9 @@ def main() -> int:
     print(f"{len(entries)} project(s) to show")
 
     old = json.loads(LOCK_FILE.read_text()) if LOCK_FILE.exists() else {}
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for e in entries:
+        e.added = (old.get(e.key) or {}).get("added") or now
     new = lock_of(entries)
     significance, reasons = compare(old, new)
     print(f"Significance: {significance}")

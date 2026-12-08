@@ -6,7 +6,8 @@
     "level": "page",
     "demo": "",
     "featured": true,
-    "hash": "6c0d8dc75a9eb286de0472b500387a17a6efaa48f6bc0326176281c66cee984e"
+    "hash": "6c0d8dc75a9eb286de0472b500387a17a6efaa48f6bc0326176281c66cee984e",
+    "added": "2026-12-06T22:04:47Z"
   },
   "Kosmos2/kosmos2": {
     "repo": "Kosmos2",
@@ -15,7 +16,8 @@
     "level": "page",
     "demo": "",
     "featured": true,
-    "hash": "41894117814cbd902ae9848ca29252bdce8fa83d96424dbde52140d32c5bffdc"
+    "hash": "41894117814cbd902ae9848ca29252bdce8fa83d96424dbde52140d32c5bffdc",
+    "added": "2026-11-28T15:56:42Z"
   },
   "MasterChefsRAG/masterchefsrag": {
     "repo": "MasterChefsRAG",
@@ -24,7 +26,8 @@
     "level": "page",
     "demo": "",
     "featured": true,
-    "hash": "592a0c887aba1a6d8b6dae7483f744356da9ea55d2c4f60ae4872117a00f0402"
+    "hash": "592a0c887aba1a6d8b6dae7483f744356da9ea55d2c4f60ae4872117a00f0402",
+    "added": "2026-11-27T19:38:41Z"
   },
   "TSPSolver/tspsolver": {
     "repo": "TSPSolver",
@@ -33,7 +36,8 @@
     "level": "card",
     "demo": "",
     "featured": false,
-    "hash": "497b1bde94ae462c5277c2ece21392182ceb53ce7fa1b49c222d0dd6a394850c"
+    "hash": "497b1bde94ae462c5277c2ece21392182ceb53ce7fa1b49c222d0dd6a394850c",
+    "added": "2026-12-08T19:02:01Z"
   },
   "chiron-agent/chiron-agent": {
     "repo": "chiron-agent",
@@ -42,6 +46,7 @@
     "level": "page",
     "demo": "",
     "featured": true,
-    "hash": "78058b379191b0f7a8ef79a97fabc8a1a901fb8801362691a578bafbe6e05e87"
+    "hash": "78058b379191b0f7a8ef79a97fabc8a1a901fb8801362691a578bafbe6e05e87",
+    "added": "2026-11-27T11:31:23Z"
   }
 }
