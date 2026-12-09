@@ -61,4 +61,13 @@
 <span class="tag">C++</span> <span class="tag">OpenCV</span> <span class="tag">CMake</span> <span class="tag">object detection</span> <span class="tag">segmentation</span> <span class="tag">object tracking</span> <span class="tag">homography</span> <span class="tag">sports analytics</span>
 </div>
 
+### Deep Learning (M.Sc.)
+
+<div class="project-card" markdown>
+<h3>RNA m5U modification site prediction</h3>
+<p class="project-meta">Deep Learning (M.Sc.) · 2025-06</p>
+<p>A custom MATLAB deep network that predicts m5U modification sites in RNA sequence windows, using learned per-position scale and shift of the base embeddings, residual 1D convolutions and multi-head attention. On the Deep-m5U benchmark test set (Noor et al., 2024) it reaches 89.8% accuracy (MCC 0.79), 87.3 ± 1.2% over five seeds on the windows not seen in training.</p>
+<span class="tag">MATLAB</span> <span class="tag">Deep Learning Toolbox</span> <span class="tag">bioinformatics</span> <span class="tag">RNA modification</span> <span class="tag">sequence classification</span> <span class="tag">attention</span>
+</div>
+
 <!-- generated:end -->
