@@ -52,4 +52,13 @@
 <span class="tag">C</span> <span class="tag">CPLEX</span> <span class="tag">CMake</span> <span class="tag">combinatorial optimisation</span> <span class="tag">travelling salesman problem</span> <span class="tag">metaheuristics</span> <span class="tag">mixed-integer programming</span>
 </div>
 
+### Computer Vision (M.Sc.)
+
+<div class="project-card" markdown>
+<h3>Billiard ball detection and tracking</h3>
+<p class="project-meta">Computer Vision (M.Sc.) · 2024-07</p>
+<p>A classical C++/OpenCV pipeline for broadcast pool videos: it finds the table, detects and classifies the balls, tracks them and draws a top-view minimap of their paths. On a 10-clip benchmark it reaches 0.76 detection mAP@0.5, 0.71 segmentation mIoU and 0.74 mAP for balls tracked to the last frame.</p>
+<span class="tag">C++</span> <span class="tag">OpenCV</span> <span class="tag">CMake</span> <span class="tag">object detection</span> <span class="tag">segmentation</span> <span class="tag">object tracking</span> <span class="tag">homography</span> <span class="tag">sports analytics</span>
+</div>
+
 <!-- generated:end -->

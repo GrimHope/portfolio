@@ -48,5 +48,15 @@
     "featured": true,
     "hash": "78058b379191b0f7a8ef79a97fabc8a1a901fb8801362691a578bafbe6e05e87",
     "added": "2026-11-27T11:31:23Z"
+  },
+  "msc-computer-vision/billiard-analysis": {
+    "repo": "msc-computer-vision",
+    "folder": "billiard-analysis",
+    "commit": "local",
+    "level": "card",
+    "demo": "",
+    "featured": false,
+    "hash": "8cdaf8e9e0289fce3a2d106f69015e8913003c9b18394c4e9c6f5cf418174e72",
+    "added": "2026-12-09T07:00:04Z"
   }
 }
