@@ -41,6 +41,13 @@
 <span class="tag">Python</span> <span class="tag">FastAPI</span> <span class="tag">React</span> <span class="tag">BM25</span> <span class="tag">bge-small</span> <span class="tag">Qwen2.5</span> <span class="tag">RAG</span> <span class="tag">LLM</span> <span class="tag">information retrieval</span> <span class="tag">evaluation</span>
 </div>
 
+<div class="project-card" markdown>
+<h3><a href="SentinelLens/sentinellens/">SentinelLens: land-cover classification from Sentinel-2 imagery</a></h3>
+<p class="project-meta">Personal projects · 2026-12</p>
+<p>A multi-branch CNN that reads the 13 spectral bands and 12 spectral indices of Sentinel-2 patches, with a 57-run ablation of what each design choice is worth. 99.09 ± 0.04% test accuracy on EuroSAT MS, up from 93.98% for the approach without the improvements.</p>
+<span class="tag">Python</span> <span class="tag">PyTorch</span> <span class="tag">ROCm</span> <span class="tag">uv</span> <span class="tag">pytest</span> <span class="tag">remote sensing</span> <span class="tag">multispectral imaging</span> <span class="tag">image classification</span> <span class="tag">ablation study</span>
+</div>
+
 ## University courses
 
 ### Operations Research 2 (M.Sc.)
@@ -68,6 +75,13 @@
 <p class="project-meta">Deep Learning (M.Sc.) · 2025-06</p>
 <p>A custom MATLAB deep network that predicts m5U modification sites in RNA sequence windows, using learned per-position scale and shift of the base embeddings, residual 1D convolutions and multi-head attention. On the Deep-m5U benchmark test set (Noor et al., 2024) it reaches 89.8% accuracy (MCC 0.79), 87.3 ± 1.2% over five seeds on the windows not seen in training.</p>
 <span class="tag">MATLAB</span> <span class="tag">Deep Learning Toolbox</span> <span class="tag">bioinformatics</span> <span class="tag">RNA modification</span> <span class="tag">sequence classification</span> <span class="tag">attention</span>
+</div>
+
+<div class="project-card" markdown>
+<h3>Risiko! army detector</h3>
+<p class="project-meta">Deep Learning (M.Sc.) · 2025-05</p>
+<p>A Tiny YOLOv4 detector in MATLAB that finds the tanks and flags of six armies on Risiko! board photos, trained on synthetic renders and fine-tuned on a few real photos; tiled detection lifts real-photo mAP@0.5 from 0.003 to 0.68.</p>
+<span class="tag">MATLAB</span> <span class="tag">Computer Vision Toolbox</span> <span class="tag">Deep Learning Toolbox</span> <span class="tag">YOLOv4</span> <span class="tag">object detection</span> <span class="tag">synthetic data</span> <span class="tag">sim-to-real</span> <span class="tag">small objects</span> <span class="tag">tiling</span>
 </div>
 
 <!-- generated:end -->

@@ -40,6 +40,13 @@ Il codice della maggior parte dei progetti è privato; ogni pagina spiega cosa f
 <span class="tag">Python</span> <span class="tag">FastAPI</span> <span class="tag">React</span> <span class="tag">BM25</span> <span class="tag">bge-small</span> <span class="tag">Qwen2.5</span> <span class="tag">RAG</span> <span class="tag">LLM</span> <span class="tag">information retrieval</span> <span class="tag">evaluation</span>
 </div>
 
+<div class="project-card" markdown>
+<h3><a href="projects/SentinelLens/sentinellens/">SentinelLens: land-cover classification from Sentinel-2 imagery</a></h3>
+<p class="project-meta">Personal projects · 2026-12</p>
+<p>A multi-branch CNN that reads the 13 spectral bands and 12 spectral indices of Sentinel-2 patches, with a 57-run ablation of what each design choice is worth. 99.09 ± 0.04% test accuracy on EuroSAT MS, up from 93.98% for the approach without the improvements.</p>
+<span class="tag">Python</span> <span class="tag">PyTorch</span> <span class="tag">ROCm</span> <span class="tag">uv</span> <span class="tag">pytest</span> <span class="tag">remote sensing</span> <span class="tag">multispectral imaging</span> <span class="tag">image classification</span> <span class="tag">ablation study</span>
+</div>
+
 <!-- featured:end -->
 
 [Tutti i progetti](projects/index.md){ .md-button } [Chi sono](about.md){ .md-button }

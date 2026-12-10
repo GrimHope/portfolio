@@ -29,6 +29,16 @@
     "hash": "592a0c887aba1a6d8b6dae7483f744356da9ea55d2c4f60ae4872117a00f0402",
     "added": "2026-11-27T19:38:41Z"
   },
+  "SentinelLens/sentinellens": {
+    "repo": "SentinelLens",
+    "folder": "",
+    "commit": "local",
+    "level": "page",
+    "demo": "",
+    "featured": true,
+    "hash": "3352c570d841fe81363c40cb044cd62caae8245475cb60e5852db432a02711c2",
+    "added": "2026-12-10T19:51:28Z"
+  },
   "TSPSolver/tspsolver": {
     "repo": "TSPSolver",
     "folder": "",
@@ -58,6 +68,16 @@
     "featured": false,
     "hash": "8cdaf8e9e0289fce3a2d106f69015e8913003c9b18394c4e9c6f5cf418174e72",
     "added": "2026-12-09T07:00:04Z"
+  },
+  "msc-deep-learning/risiko-detector": {
+    "repo": "msc-deep-learning",
+    "folder": "risiko-detector",
+    "commit": "local",
+    "level": "card",
+    "demo": "",
+    "featured": false,
+    "hash": "4d60c335e6e32eddaa71129fe794fcae05e58891bc431ec91a1cd1f9549ece79",
+    "added": "2026-12-10T19:51:28Z"
   },
   "msc-deep-learning/rna-m5u-prediction": {
     "repo": "msc-deep-learning",
